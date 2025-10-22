@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SafeKeyboard", "SafeKeyboard\SafeKeyboard.csproj", "{91DD4A51-2AA2-4D02-A4A4-91E42E0BE970}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SafeKeyboard.Tests", "SafeKeyboard.Tests\SafeKeyboard.Tests.csproj", "{68168A46-C6DE-4EB3-88F4-49B21649C960}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91DD4A51-2AA2-4D02-A4A4-91E42E0BE970}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91DD4A51-2AA2-4D02-A4A4-91E42E0BE970}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91DD4A51-2AA2-4D02-A4A4-91E42E0BE970}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91DD4A51-2AA2-4D02-A4A4-91E42E0BE970}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68168A46-C6DE-4EB3-88F4-49B21649C960}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68168A46-C6DE-4EB3-88F4-49B21649C960}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68168A46-C6DE-4EB3-88F4-49B21649C960}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68168A46-C6DE-4EB3-88F4-49B21649C960}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D2957B31-7E65-425F-92A8-72796BACFFD9}
+	EndGlobalSection
+EndGlobal
